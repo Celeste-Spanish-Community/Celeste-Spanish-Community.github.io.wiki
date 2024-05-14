@@ -1,3 +1,3 @@
 [**Inicio**](Inicio)
-# Tutoriales
+## Tutoriales
 [Tu primer mapa](Tu-primer-mapa)
